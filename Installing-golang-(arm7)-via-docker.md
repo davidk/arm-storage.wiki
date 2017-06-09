@@ -8,4 +8,4 @@
 
 # Building rkt using docker
 
-    docker run -v $PWD:/opt/rkt arm32v7/debian:sid /bin/bash -c "cd /opt/rkt && ./scripts/install-deps-debian-sid.sh && ./autogen.sh && ./configure --disable-tpm --with-stage1-flavors=host && GOARCH=arm GOARM=7 CGO_ENABLED=0 make"
+    docker run -v $PWD:/opt/rkt arm32v7/debian:sid /bin/bash -c "cd /opt/rkt && ./scripts/install-deps-debian-sid.sh && ./autogen.sh && ./configure --disable-tpm --with-stage1-flavors=host && GOARCH=arm GOARM=7 make"
