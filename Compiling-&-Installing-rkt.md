@@ -1,0 +1,12 @@
+Note: These instructions don't work yet because rkt wants systemd-sysusers to be installed. It might be possible to drop this into the odroid system from the debian sid image, but I have not tested this yet.
+
+# Getting rkt up and running
+    
+    # Install dependencies
+
+    sudo apt-get install systemd-container -y
+    sudo useradd rkt
+
+# Building rkt using docker
+
+    docker run -v $PWD:/opt/rkt arm32v7/debian:sid /bin/bash -c "cd /opt/rkt && ./scripts/install-deps-debian-sid.sh && ./autogen.sh && ./configure --disable-tpm --with-stage1-flavors=host && GOARCH=arm GOARM=7 make"
