@@ -1,5 +1,11 @@
 Note: systemd-sysusers is unavailable until most of sid trickles down (and from there to the various Debian forks). Snapping it up from the build container (as well as the library it needs) is a hacky workaround for now.
 
+Note 2: On the Raspberry Pi 3 this requires additional hacks, which aren't covered yet.
+
+    sudo rkt run --interactive docker://arm32v7/debian --insecure-options=image
+    stage1: cannot get environment: rkt needs systemd-nspawn >= 220. /usr/bin/systemd-nspawn version not supported: systemd 215
+
+
 # Getting rkt up and running
     
     # Install dependencies
