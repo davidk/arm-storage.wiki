@@ -1,4 +1,4 @@
-Note: These instructions don't fully work yet because rkt wants systemd-sysusers to be installed. It might be possible to drop this into the odroid system from the debian sid image, but I have not tested this yet.
+Note: systemd-sysusers is unavailable until most of sid trickles down (and from there to the various Debian forks). Snapping it up from the build container (as well as the library it needs) is a hacky workaround for now.
 
 # Getting rkt up and running
     
