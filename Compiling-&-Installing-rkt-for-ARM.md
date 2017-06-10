@@ -26,3 +26,6 @@ Note: systemd-sysusers is unavailable until most of sid trickles down (and from 
     sudo cp ./libsystemd-shared-232.so /lib
     cd build-rkt-1.26.0+git/target/bin
     sudo cp * /usr/local/bin/
+
+    # Meta
+    sudo rkt run --interactive docker://arm32v7/debian --insecure-options=image
