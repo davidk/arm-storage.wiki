@@ -3,8 +3,9 @@
 Minio doesn't offer an ARM docker container (they do offer a prebuilt binary), but for the purposes of this article one was built. Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/minio/minio/master/Dockerfile.armhf) to build your own with the latest changes.
     
     # Adding mount points for an external disk (1TB 2.5")
-    # TIP: UUID will be unique to your drive/disk. To get /dev/sda1's UUID, run the following:
-    # sudo blkid /dev/sda1
+    
+    # UUID will be unique to your drive/disk. To get /dev/sda1's UUID, run the following:     
+    sudo blkid /dev/sda1
   
     # Adding disk to mount on boot
     echo 'UUID="5073-518C" /media/disk vfat rw,relatime,errors=remount-ro,uid=1000,gid=1000 0 0' | sudo tee -a /etc/fstab
