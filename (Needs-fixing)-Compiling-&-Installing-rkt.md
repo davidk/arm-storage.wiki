@@ -4,9 +4,11 @@ Note: These instructions don't work yet because rkt wants systemd-sysusers to be
     
     # Install dependencies
 
-    sudo apt-get install systemd-container -y
+    sudo apt-get install systemd-container git -y
     sudo useradd rkt
 
-# Building rkt using docker
 
+# Building rkt using docker
+    git clone https://github.com/rkt/rkt
+    cd rkt
     docker run -v $PWD:/opt/rkt arm32v7/debian:sid /bin/bash -c "cd /opt/rkt && ./scripts/install-deps-debian-sid.sh && ./autogen.sh && ./configure --disable-tpm --with-stage1-flavors=host && GOARCH=arm GOARM=7 make"
