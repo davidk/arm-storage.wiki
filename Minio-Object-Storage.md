@@ -1,6 +1,6 @@
 ### Minio Object Storage
 
-Minio doesn't offer an ARM docker container (they do offer a prebuilt binary), but for the purposes of this article one was built. Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/minio/minio/master/Dockerfile.armhf) to build your own with the latest changes.
+Minio offers an ARM docker container on Docker Hub [here](https://hub.docker.com/r/minio/minio/tags/). Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/minio/minio/master/Dockerfile.armhf) to build your own with the latest changes.
     
     # Adding mount points for an external disk (1TB 2.5")
     
@@ -26,4 +26,4 @@ Minio doesn't offer an ARM docker container (they do offer a prebuilt binary), b
     -v $HOME/.config/lego/certificates/$HOSTNAME.key:/root/.minio/certs/private.key \
     -v $HOME/.config/lego/certificates/$HOSTNAME.crt:/root/.minio/certs/public.crt \
     --restart unless-stopped \
-    keyglitch/minio-arm server /export
+    minio/minio:RELEASE-2017-06-13T19-01-01Z-armhf server /export
