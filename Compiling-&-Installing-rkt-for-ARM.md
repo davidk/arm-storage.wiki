@@ -5,7 +5,7 @@ Note: systemd-sysusers is unavailable until most of sid trickles down (and from 
     sudo rkt run --interactive docker://arm32v7/debian --insecure-options=image
     stage1: cannot get environment: rkt needs systemd-nspawn >= 220. /usr/bin/systemd-nspawn version not supported: systemd 215
 
-Note 2: On the _Raspberry Pi 3_ this requires additional hacks, which aren't covered yet.
+Note 2: On the _Raspberry Pi 3_ this requires additional hacks, which aren't covered yet. IIRC libraries are not linked, so ldd/ldconfig -v your way out
 
 # Getting rkt up and running (Odroid XU4)
     
