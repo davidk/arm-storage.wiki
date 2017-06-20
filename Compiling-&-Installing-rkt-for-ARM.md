@@ -1,10 +1,11 @@
-Note: systemd-sysusers is unavailable until most of sid trickles down (and from there to the various Debian forks). Snapping it up from the build container (as well as the library it needs) is a hacky workaround for now.
+This page is a record of attempting to get rkt working on the Odroid XU4. The current status is that it kinda works, but isn't ideal at all to install with an out-of-date systemd.
 
-Note 2: On the _Raspberry Pi 3_ this requires additional hacks, which aren't covered yet.
+Note: systemd-sysusers is unavailable until most of sid trickles down (and from there to the various Debian forks). Snapping it up from the build container (as well as the library it needs) is a hacky workaround for now.
 
     sudo rkt run --interactive docker://arm32v7/debian --insecure-options=image
     stage1: cannot get environment: rkt needs systemd-nspawn >= 220. /usr/bin/systemd-nspawn version not supported: systemd 215
 
+Note 2: On the _Raspberry Pi 3_ this requires additional hacks, which aren't covered yet.
 
 # Getting rkt up and running (Odroid XU4)
     
