@@ -6,7 +6,7 @@
 
     passwd odroid
 
-### Add odroid to sudo nopasswd (optional, makes it feel like the Pi)
+### Add odroid to sudo nopasswd (no password for sudo operations)
 
     echo "odroid ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/010_odroid-nopasswd
 
