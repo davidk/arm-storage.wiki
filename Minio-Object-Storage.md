@@ -2,7 +2,9 @@
 
 Minio offers an ARM docker container on Docker Hub [here](https://hub.docker.com/r/minio/minio/tags/). Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/minio/minio/master/Dockerfile.armhf) to build your own with the latest changes.
     
-    # Adding mount points for an external disk (1TB 2.5")
+# Adding mount points for an external disk (1TB 2.5")
+
+Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-code-quickstart-guide) (bit rot protection).
     
     # UUID will be unique to your drive/disk. To get /dev/sda1's UUID, run the following:     
     sudo blkid /dev/sda1
@@ -12,8 +14,8 @@ Minio offers an ARM docker container on Docker Hub [here](https://hub.docker.com
     sudo mount -a
     sudo mkdir -p /media/disk/minio-storage
     
-    # Starting Minio
-    #
+# Starting Minio
+
     # Minio will be started every time the Docker daemon is (so this container 
     # will come up on boot). Make sure $HOME is populated with certificate 
     # information before proceeding if SSL is desired.
