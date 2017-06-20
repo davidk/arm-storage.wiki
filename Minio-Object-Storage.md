@@ -14,8 +14,9 @@ Minio offers an ARM docker container on Docker Hub [here](https://hub.docker.com
     
     # Starting Minio
     #
-    # Minio will be started every time the Docker daemon is (so this container will come up on boot)
-    # Make sure $HOME is populated with certificate information before proceeding if SSL is desired.
+    # Minio will be started every time the Docker daemon is (so this container 
+    # will come up on boot). Make sure $HOME is populated with certificate 
+    # information before proceeding if SSL is desired.
     
     ls $HOME/.config/lego/certificates/$HOSTNAME.*
     
