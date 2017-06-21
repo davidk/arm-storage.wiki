@@ -4,6 +4,6 @@
 
 * [Minio object storage](Minio-Object-Storage)
 
-* [Installing Camlistore](Installing-Camlistore)
+* [Camlistore](Installing-Camlistore)
 
 * [System Tuning](System-Tuning)
