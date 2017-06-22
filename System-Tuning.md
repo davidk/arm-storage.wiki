@@ -5,3 +5,10 @@ Jumbo frames (for networks which support GigE) -- this works around stock dhcp c
 Permanently spinny disks are annoying. Make all /dev/sd stuff spin down through udev (h/t: [Arch Linux Wiki](https://wiki.archlinux.org/index.php/hdparm#Persistent_configuration_using_udev_rule))
 
     echo 'ACTION=="add|change", KERNEL=="sd[a-z]", ATTR{queue/rotational}=="1", RUN+="/sbin/hdparm -B 127 -S 12 /dev/%k"' | sudo tee -a /etc/udev/rules.d/50-hdparm.rules
+    sudo udevadm control --reload-rules && sudo udevadm trigger
+    
+    # To check that the changes above applied, query your disks (the value 127 should now be set on supported drives):
+    sudo hdparm -I /dev/sd{a,b,c} | grep level
+	Advanced power management level: 127
+	Advanced power management level: 127
+	Advanced power management level: 127
