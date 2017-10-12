@@ -1,3 +1,6 @@
+Camlistore is useful for backing up social media content and other bits and pieces (like photos) that are easy to pile into a corner and forget about. Right now Camlistore is in the early stages of usability, but giving it a whirl is pretty easy.
+
+For a more through overview of Camlistore, [look here](https://camlistore.org/doc/overview).
 
 ### Installing Camlistore
 
