@@ -2,7 +2,7 @@
 
 Minio offers an ARM docker container on Docker Hub [here](https://hub.docker.com/r/minio/minio/tags/). Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/minio/minio/master/Dockerfile.armhf) to build your own with the latest changes.
     
-# Adding mount points for an external disk (1TB 2.5")
+# Adding mount points for an external disk
 
 Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-code-quickstart-guide) (bit rot protection).
     
