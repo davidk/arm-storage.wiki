@@ -7,3 +7,5 @@
 * [Camlistore](Installing-Camlistore)
 
 * [System Tuning](System-Tuning)
+
+* [3D printing a case for the Odroid](3D-printing-a-case-for-the-Odroid)
