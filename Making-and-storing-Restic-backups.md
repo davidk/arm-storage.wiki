@@ -1,6 +1,6 @@
 # Restic
 
-With Restic, we can push backups up to Minio on the Odroid. There isn't any server-side component (Minio just has to be listening), so this can all be done locally on your own computer.
+With Restic, we can push backups up to Minio on the Odroid. There isn't any Restic server-side component (Minio just has to be online), so this is done locally on your own computer.
 
 * [Download the latest restic release here](https://github.com/restic/restic/releases)
 
