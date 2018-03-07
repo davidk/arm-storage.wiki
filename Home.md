@@ -1,5 +1,14 @@
 # Turning an Odroid XU4 (or other ARM equivalent system) into a quiet storage box
 
+### Acquiring an Odroid XU4
+
+XU4 w/fan (USA): https://ameridroid.com/products/odroid-xu4
+Fanless XU4Q version (USA): https://ameridroid.com/products/odroid-xu4q
+
+The 5V PSU required for the XU4/Q is 5v/4A, so it may also need to be purchased at the same time.
+
+### How to use this guide
+
 Follow the sidebar (not the pages dropdown) in order till "Lets Encrypt via Lego"; the
 services afterwards are entirely independent, but use the SSL certificate provided by Lets
 Encrypt if possible.
