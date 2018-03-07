@@ -26,11 +26,13 @@ Shortcuts:
 
 `./restic -r s3:https://example.com:9000/restic-backup init`
 
-### Devise a password and keep it safe (required to recover backups / interact with the repository).
+Restic will ask for a password and confirmation. Keep it safe (required to recover backups / interact with the repository).
 
 ### To run a backup:
 
 `./restic -r s3:https://example.com:9000/restic-backup backup ~`
+
+Restic will ask for your password and backup the home directory, placing it into Minio on the Odroid.
 
 ### Wrapping everything up in a script:
 
