@@ -14,6 +14,14 @@ With Restic, we can push backups up to Minio. There isn't any server-side compon
 
 `export AWS_SECRET_ACCESS_KEY="mySecretKey"`
 
+----
+
+Shortcuts:
+
+`export AWS_ACCESS_KEY_ID="$(docker logs minio 2>/dev/null | grep -E 'AccessKey:' | tail -n1 | cut -d' ' -f2)"`
+
+`export AWS_SECRET_ACCESS_KEY="$(docker logs minio 2>/dev/null | grep -E 'SecretKey:' | tail -n1 | cut -d' ' -f2)"`
+
 ### Change the following to match your own Minio instance
 
 `./restic -r s3:https://example.com:9000/restic-backup init`
