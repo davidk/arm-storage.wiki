@@ -4,7 +4,7 @@ With Restic, we can push backups up to Minio. There isn't any server-side compon
 
 * [Download the latest restic release here](https://github.com/restic/restic/releases)
 
-### On the Odroid, with the pMinio container running](Minio-Object-Storage):
+### On the Odroid, with the [Minio container running](Minio-Object-Storage):
 
 `docker logs minio 2>/dev/null | grep -E '(Access|Secret)Key:' | tail -n2`
 
