@@ -11,6 +11,7 @@ With Restic, we can push backups up to Minio. There isn't any server-side compon
 #### This will give you the `AccessKey` and the `SecretKey`.
 
 `export AWS_ACCESS_KEY_ID="myAccessKey"`
+
 `export AWS_SECRET_ACCESS_KEY="mySecretKey"`
 
 ### Change the following to match your own Minio instance
