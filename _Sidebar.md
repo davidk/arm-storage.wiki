@@ -4,7 +4,7 @@
 
 * [Minio object storage](Minio-Object-Storage)
 
-* [Camlistore](Installing-Camlistore)
+* [Perkeep](Installing-Perkeep-(formerly-Camlistore))
 
 * [System Tuning](System-Tuning)
 
