@@ -1,4 +1,8 @@
-# Turning an Odroid XU4 (or other ARM equivalent system) into a quiet storage box
+# Turning an Odroid XU4 into a quiet storage box
+
+### About
+
+The Odroid XU4/Q is a relatively speedy single-board computer with good amounts of I/O (USB 3.0, Gigabit Ethernet). This is perfect for a quiet, low power storage machine in a corner somewhere.
 
 ### Acquiring an Odroid XU4
 
