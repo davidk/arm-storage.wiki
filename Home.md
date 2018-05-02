@@ -8,7 +8,7 @@ Encrypt if possible.
 
 Where possible, Docker containers are used to keep the base system somewhat tidy.
 
-### About
+### The Odroid
 
 The Odroid XU4/Q is a relatively speedy single-board computer with good amounts of I/O (USB 3.0, Gigabit Ethernet). This is perfect for a quiet, low power storage machine in a corner somewhere.
 
