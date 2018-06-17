@@ -18,4 +18,10 @@ XU4 w/fan (USA): https://ameridroid.com/products/odroid-xu4
 
 Fanless XU4Q version (USA): https://ameridroid.com/products/odroid-xu4q
 
-The 5V PSU required for the XU4/Q is a 5V / 4A wall plug, so it may also need to be purchased at the same time.
+The 5V PSU required for the XU4/Q is a 5V / 4A wall plug, so it may also need to be purchased at the same time. And be sure to get a microSD card as well (the faster emmc is nice, but not necessary for this project).
+
+### Installing the base distribution
+
+This project expects Ubuntu as the base image. It can be downloaded from the Odroid mirrors: https://wiki.odroid.com/odroid-xu4/os_images/linux/start
+
+Once its downloaded, [Etcher.io](https://etcher.io/) is a great option for imaging safely to the microSD card.
