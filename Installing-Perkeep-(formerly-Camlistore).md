@@ -20,3 +20,23 @@ Note: Perkeep can sometimes fail to build inside this container (some of the asm
         -v /media/disk/perkeep_files:/root/var/perkeep \
         --restart unless-stopped \
         perkeep
+
+### Storing Perkeep's data in Minio
+
+It's possible to make Perkeep use Minio's storage for blobs, instead of putting Perkeep on a single drive. The configuration looks something like this:
+
+        {
+            "https": true,
+            "httpsCert": "/home/perkeep/.config/perkeep/certs/public.crt",
+            "httpsKey": "/home/perkeep/.config/perkeep/certs/private.key",
+            "identitySecretRing": "/home/perkeep/.config/perkeep/identity-secring.gpg",
+            "packRelated": true,
+            "levelDB": "/home/perkeep/var/perkeep/index.leveldb",
+            "auth": "userpass:perkeep:your_perkeep_password:+localhost",
+            "listen": "0.0.0.0:3180",
+            "baseURL": "https://perkeep.example.com:3180",
+            "identity": "DECAFBAD",
+            "s3": "MINIO_ACCESS_KEY_HERE:MINIO_SECRET_KEY_HERE:MINIO_BUCKET_NAME:your-minio-instance-no-port.example.com"
+        }
+
+
