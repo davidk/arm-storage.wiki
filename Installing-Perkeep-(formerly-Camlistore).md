@@ -45,7 +45,7 @@ There doesn't seem to be anything other than [virtual-hosted-style URLs](https:/
 
 Here's a sample **minio** configuration ([find more information on all the knobs here](https://docs.minio.io/docs/minio-server-configuration-guide.html)):
 
-Put this in `~/.config/minio/config.json`:
+Put this in `~/.config/minio/config.json` (`domain` was the only configuration element changed here, so this doesn't need to be cut and pasted in):
 
 	{
 		"version": "28",
@@ -79,3 +79,5 @@ Put this in `~/.config/minio/config.json`:
 			}
 		}
 	}
+
+Setting up a subdomain that points to minio called `mybucket.your-minio-instance-no-port.example.com` will cause Perkeep to use `mybucket` to store blobs.
