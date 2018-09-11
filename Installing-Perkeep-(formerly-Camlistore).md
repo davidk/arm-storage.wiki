@@ -25,6 +25,8 @@ Note: Perkeep can sometimes fail to build inside this container (some of the asm
 
 It's possible to make Perkeep use Minio's storage for blobs, instead of putting Perkeep on a single drive. The configuration looks something like this:
 
+`~/.config/perkeep/server-config.json` (be sure to change `auth`, `baseURL`, `identity`, and `s3` to your own values)
+
         {
             "https": true,
             "httpsCert": "/home/perkeep/.config/perkeep/certs/public.crt",
@@ -33,10 +35,47 @@ It's possible to make Perkeep use Minio's storage for blobs, instead of putting 
             "packRelated": true,
             "levelDB": "/home/perkeep/var/perkeep/index.leveldb",
             "auth": "userpass:perkeep:your_perkeep_password:+localhost",
-            "listen": "0.0.0.0:3180",
-            "baseURL": "https://perkeep.example.com:3180",
+            "listen": "0.0.0.0:3179",
+            "baseURL": "https://perkeep.example.com:3179",
             "identity": "DECAFBAD",
             "s3": "MINIO_ACCESS_KEY_HERE:MINIO_SECRET_KEY_HERE:MINIO_BUCKET_NAME:your-minio-instance-no-port.example.com"
         }
 
+There doesn't seem to be anything other than [virtual-hosted-style URLs](https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingBucket.html#access-bucket-intro) for access, so Minio will have to be configured appropriately. 
 
+Here's a sample **minio** configuration ([find more information on all the knobs here](https://docs.minio.io/docs/minio-server-configuration-guide.html)):
+
+Put this in `~/.config/minio/config.json`:
+
+	{
+		"version": "28",
+		"credential": {
+			"accessKey": "MINIO_ACCESS_KEY_HERE",
+			"secretKey": "MINIO_SECRET_KEY_HERE"
+		},
+		"region": "",
+		"browser": "on",
+		"worm": "off",
+		"domain": "your-minio-instance-no-port.example.com",
+		"storageclass": {
+			"standard": "",
+			"rrs": ""
+		},
+		"cache": {
+			"drives": [],
+			"expiry": 90,
+			"maxuse": 80,
+			"exclude": []
+		},
+		"logger": {
+			"console": {
+				"enabled": true
+			},
+			"http": {
+				"1": {
+					"enabled": false,
+					"endpoint": ""
+				}
+			}
+		}
+	}
