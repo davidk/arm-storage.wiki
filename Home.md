@@ -20,6 +20,12 @@ Fanless XU4Q version (USA): https://ameridroid.com/products/odroid-xu4q
 
 The 5V PSU required for the XU4/Q is a 5V / 4A wall plug, so it may also need to be purchased at the same time. And be sure to get a microSD card as well (the faster emmc is nice, but not necessary for this project).
 
+### Hard Drives
+
+This storage system uses four USB attached drives (through a powered hub) to run Minio, in an erasure-coded setup. You don't need to do this, but be sure to change things in the documentation as you go, if you decide to use more or less drives than specified.
+
+The drives in my setup are a mixture of 1 SSD (to run Prometheus) along with three other various kinds of consumer grade USB storage bits.
+
 ### Installing the base distribution
 
 This project expects Ubuntu as the base image. It can be downloaded from the Odroid mirrors: https://wiki.odroid.com/odroid-xu4/os_images/linux/start
