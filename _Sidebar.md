@@ -6,7 +6,7 @@
 
 * [Minio object storage](Minio-Object-Storage)
 
-* [Perkeep](Installing-Perkeep)
+* [Perkeep](Perkeep)
 
 * [System Tuning](System-Tuning)
 
