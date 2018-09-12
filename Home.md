@@ -18,7 +18,9 @@ XU4 w/fan (USA): https://ameridroid.com/products/odroid-xu4
 
 Fanless XU4Q version (USA): https://ameridroid.com/products/odroid-xu4q
 
-The 5V PSU required for the XU4/Q is a 5V / 4A wall plug, so it may also need to be purchased at the same time. And be sure to get a microSD card as well (the faster emmc is nice, but not necessary for this project).
+Power Supply: The 5V PSU required for the XU4/Q is a 5V / 4A wall plug, so it may also need to be purchased at the same time. 
+
+Storage: And be sure to get a microSD card as well (the faster emmc is nice, but not necessary for this project).
 
 ### Hard Drives
 
