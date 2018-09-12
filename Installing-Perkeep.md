@@ -1,6 +1,6 @@
 Perkeep is useful for backing up social media content and other bits and pieces (like photos) that are easy to pile into a corner and forget about. Right now Perkeep is in the early stages of usability, but giving it a whirl is pretty easy.
 
-For a more through overview of Perkeep, [look here](https://camlistore.org/doc/overview).
+For a more through overview of Perkeep, [look here](https://perkeep.org/doc/overview).
 
 ### Installing Perkeep
 
