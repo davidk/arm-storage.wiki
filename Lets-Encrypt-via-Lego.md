@@ -1,9 +1,9 @@
 ### Lets Encrypt via Lego:
         
-    # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ #
-    # Fill out everything with a REPLACE_ME                     #
-    # Change the challenge method if using different stuff      #
-    # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ #
+    # 
+    # Fill out everything with a REPLACE_ME                    
+    # Change the challenge method if using different stuff
+    #
     
     docker run --rm \
     -v $HOME/.config/lego:/.lego \
