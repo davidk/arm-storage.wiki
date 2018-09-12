@@ -26,6 +26,14 @@ This storage system uses four USB attached drives (through a powered hub) to run
 
 The drives in my setup are a mixture of 1 SSD (to run Prometheus) along with three other various kinds of consumer grade USB storage bits.
 
+### Odroid case
+
+If you have a 3D printer, there are cases for the Odroid. For 3D printing a case to hold the Odroid XU4(Q), try these designs:
+
+A case for the Odroid XU4 by CBiker on Thingiverse: [https://www.thingiverse.com/thing:1249589](https://www.thingiverse.com/thing:1249589)
+
+For an Odroid XU4Q (with the large, fanless blue heatsink), try this modified cover: [https://www.thingiverse.com/thing:2321721](https://www.thingiverse.com/thing:2321721) [N.B. This is a modification of the original author's that i've done for the fanless version]
+
 ### Installing the base distribution
 
 This project expects Ubuntu as the base image. It can be downloaded from the Odroid mirrors: https://wiki.odroid.com/odroid-xu4/os_images/linux/start
