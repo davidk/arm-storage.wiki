@@ -30,7 +30,9 @@ Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-c
     # information before proceeding if SSL is desired.
     
     ls $HOME/.config/lego/certificates/$HOSTNAME.*
-    
+
+Running minio:
+
     docker run -d -p 0.0.0.0:9000:9000 \
     --name minio-instance \
     -v /media/disk/minio-storage:/export \
