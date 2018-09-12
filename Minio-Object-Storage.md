@@ -10,7 +10,7 @@ The one on the Hub is re-built occasionally, at random, and can be pulled by doi
 
 # Adding mount points for an external disk
 
-Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-code-quickstart-guide) (bit rot protection).
+Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-code-quickstart-guide) (bitrot/drive loss protection).
     
     # UUID will be unique to your drive/disk. To get /dev/sda1's UUID, run the following:     
     sudo blkid /dev/sda1
