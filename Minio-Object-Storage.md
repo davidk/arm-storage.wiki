@@ -33,7 +33,7 @@ Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-c
 
 Running minio:
 
-    docker run -d -p 0.0.0.0:9000:9000 \
+    docker run -d -p 0.0.0.0:443:9000 \
     --name minio-instance \
     -v /media/disk/minio-storage:/export \
     -v /media/disk2/minio-storage:/export2 \
@@ -44,3 +44,5 @@ Running minio:
     -v $HOME/.config/lego/certificates/$HOSTNAME.crt:/root/.minio/certs/public.crt \
     --restart unless-stopped \
     keyglitch/arm-storage:minio-latest server /export
+
+Minio will now be accessible on port 443. To login, run `docker logs minio-instance` to grab the necessary credentials. Or run `cat ~/.config/minio/config.json | jq -r '.credential|select(".accessKey|.secretKey")'` --(you may need to sudo).
