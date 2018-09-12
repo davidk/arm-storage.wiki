@@ -1,3 +1,5 @@
+These are generally things that are nice to do for a storage device. All except the Docker installation are optional.
+
 ### Disable the GUI
 
     sudo systemctl set-default multi-user.target
