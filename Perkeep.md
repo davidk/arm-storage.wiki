@@ -10,7 +10,9 @@ Note: Perkeep can sometimes fail to build inside this container (some of the asm
     mkdir perkeep && cd perkeep
     curl https://raw.githubusercontent.com/davidk/arm-storage/master/Dockerfiles/perkeep/Dockerfile > Dockerfile
     docker build -t perkeep .
-   
+
+Running Perkeep:   
+
     # Running perkeep, on port 3179
     docker run -d -p 0.0.0.0:3179:3179 \
         --name perkeep \
