@@ -22,7 +22,7 @@ The 5V PSU required for the XU4/Q is a 5V / 4A wall plug, so it may also need to
 
 ### Hard Drives
 
-This storage system uses four USB attached drives (through a powered hub) to run Minio, in an erasure-coded setup. You don't need to do this, but be sure to change things in the documentation as you go, if you decide to use more or less drives than specified.
+This storage system uses four USB attached drives (through a powered hub) to run Minio, in an [erasure-coded setup](https://docs.minio.io/docs/distributed-minio-quickstart-guide). You don't need to do this, but be sure to change things in the documentation as you go, if you decide to use more or less drives than specified.
 
 The drives in my setup are a mixture of 1 SSD (to run Prometheus) along with three other various kinds of consumer grade USB storage bits.
 
