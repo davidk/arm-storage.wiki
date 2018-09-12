@@ -1,7 +1,13 @@
 ### Minio Object Storage
 
-Minio offers an ARM docker container on Docker Hub [here](https://hub.docker.com/r/minio/minio/tags/). Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/minio/minio/master/Dockerfile.armhf) to build your own with the latest changes.
-    
+Minio no longer provides a Dockerfile/pre-built image for armhf architectures. However, we can still build one ourselves.
+
+Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/davidk/arm-storage/master/Dockerfiles/minio/Dockerfile) to build your own Minio container with the latest changes.
+
+The one on the Hub is re-built occasionally, at random, and can be pulled by doing:
+
+`docker pull keyglitch/arm-storage:minio-latest`
+
 # Adding mount points for an external disk
 
 Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-code-quickstart-guide) (bit rot protection).
@@ -10,7 +16,10 @@ Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-c
     sudo blkid /dev/sda1
   
     # Adding disk to mount on boot
-    echo 'UUID="5073-518C" /media/disk vfat rw,relatime,errors=remount-ro,uid=1000,gid=1000 0 0' | sudo tee -a /etc/fstab
+    echo 'UUID="UUID_GOES_HERE" /media/disk ext4 rw,noatime,nofail 0 0' | sudo tee -a /etc/fstab
+    echo 'UUID="UUID_GOES_HERE" /media/disk2 ext4 rw,noatime,nofail 0 0' | sudo tee -a /etc/fstab
+    echo 'UUID="UUID_GOES_HERE" /media/disk3 ext4 rw,noatime,nofail 0 0' | sudo tee -a /etc/fstab
+    echo 'UUID="UUID_GOES_HERE" /media/disk4 ext4 rw,noatime,nofail 0 0' | sudo tee -a /etc/fstab
     sudo mount -a
     sudo mkdir -p /media/disk/minio-storage
     
@@ -25,8 +34,11 @@ Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-c
     docker run -d -p 0.0.0.0:9000:9000 \
     --name minio-instance \
     -v /media/disk/minio-storage:/export \
+    -v /media/disk2/minio-storage:/export2 \
+    -v /media/disk3/minio-storage:/export3 \
+    -v /media/disk4/minio-storage:/export4 \
     -v $HOME/.config/minio/:/root/.minio/ \
     -v $HOME/.config/lego/certificates/$HOSTNAME.key:/root/.minio/certs/private.key \
     -v $HOME/.config/lego/certificates/$HOSTNAME.crt:/root/.minio/certs/public.crt \
     --restart unless-stopped \
-    minio/minio:RELEASE-2017-06-13T19-01-01Z-armhf server /export
+    keyglitch/arm-storage:minio-latest server /export
