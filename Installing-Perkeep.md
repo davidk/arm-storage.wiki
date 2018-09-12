@@ -82,6 +82,6 @@ Put this in `~/.config/minio/config.json` (`domain` was the only configuration e
 
 #### Subdomains
 
-Setting up a subdomain that points to minio called `mybucket.your-minio-instance-no-port.example.com` will cause Perkeep to use `mybucket` to store blobs.
+Setting up a subdomain that points to minio called `mybucket.your-minio-instance-no-port.example.com` will cause Perkeep to use `mybucket` on Minio instance `your-minio-instance-no-port.example.com` to store blobs.
 
 The `docker run` command stays the same, including the volume mounts (the indexes are built on disk).
