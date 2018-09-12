@@ -1,5 +1,9 @@
 ### Lets Encrypt via Lego:
-        
+
+This will automatically provision a Lets Encrypt SSL certificate that can be shared across every container. The current setup assumes a domain name using [CloudFlare](https://cloudflare.com)'s DNS.
+
+[Lego offers other DNS providers, too](https://github.com/xenolf/lego/tree/master/providers/dns). The best way to figure out how to use each provider would be to look through the [Godoc formatted documentation](https://godoc.org/github.com/xenolf/lego)
+
     # 
     # Fill out everything with a REPLACE_ME                    
     # Change the challenge method if using different stuff
