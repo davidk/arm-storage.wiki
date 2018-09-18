@@ -21,7 +21,7 @@ Running Perkeep:
         -v $HOME/.config/perkeep:/root/.config/perkeep/ \
         -v /media/disk/perkeep_files:/root/var/perkeep \
         --restart unless-stopped \
-        perkeep
+        keyglitch/arm-storage:perkeep
 
 ### Storing Perkeep's data in Minio
 
@@ -47,7 +47,7 @@ There doesn't seem to be anything other than [virtual-hosted-style URLs](https:/
 
 Here's a sample **minio** configuration ([find more information on all the knobs here](https://docs.minio.io/docs/minio-server-configuration-guide.html)):
 
-Put this in `~/.config/minio/config.json` (`domain` was the only configuration element changed here, so this doesn't need to be cut and pasted in):
+Put this in `~/.config/minio/config.json` (in this configuration `domain` and `region` were the only variables changed):
 
 	{
 		"version": "28",
@@ -55,7 +55,7 @@ Put this in `~/.config/minio/config.json` (`domain` was the only configuration e
 			"accessKey": "MINIO_ACCESS_KEY_HERE",
 			"secretKey": "MINIO_SECRET_KEY_HERE"
 		},
-		"region": "",
+		"region": "us-east-1",
 		"browser": "on",
 		"worm": "off",
 		"domain": "your-minio-instance-no-port.example.com",
