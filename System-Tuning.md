@@ -18,3 +18,9 @@ Make all /dev/sd stuff spin down through udev (h/t: [Arch Linux Wiki](https://wi
 ### Disk dropouts: USB disk drive quirks, disable UAS
 
 UAS can cause instability (disks might disappear under load). An unsightly bandaid is to disable it, at the expense of some performance (the file is located in `/media/boot/boot.ini`): https://wiki.odroid.com/odroid-xu4/os_images/linux/ubuntu_4.14/20171213#known_issues_and_tips
+
+To easily find the USB VID/PID of your disks, run the following:
+
+`lsusb -tv`
+
+Then add `usb-storage.quirks=999A:888B:u,111d:0222:u,0333:a441:u`, separating each unique USB VID/PID with a `,` and substituting your own values.
