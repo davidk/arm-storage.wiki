@@ -12,8 +12,8 @@ The one on the Hub is re-built occasionally, at random, and can be pulled by doi
 
 Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-code-quickstart-guide) (bitrot/drive loss protection).
     
-    # UUID will be unique to your drive/disk. To get /dev/sda1's UUID, run the following:     
-    sudo blkid /dev/sda1
+    # UUID will be unique to your drive/disk. To getyour drives' UUIDs, run the following:     
+    sudo blkid
   
     # Adding disk to mount on boot
     echo 'UUID="UUID_GOES_HERE" /media/disk ext4 rw,noatime,nofail 0 0' | sudo tee -a /etc/fstab
@@ -22,7 +22,10 @@ Use 4+ disks for [erasure code minio](https://docs.minio.io/docs/minio-erasure-c
     echo 'UUID="UUID_GOES_HERE" /media/disk4 ext4 rw,noatime,nofail 0 0' | sudo tee -a /etc/fstab
     sudo mount -a
     sudo mkdir -p /media/disk/minio-storage
-    
+    sudo mkdir -p /media/disk2/minio-storage
+    sudo mkdir -p /media/disk3/minio-storage    
+    sudo mkdir -p /media/disk4/minio-storage
+
 # Starting Minio
 
     # Minio will be started every time the Docker daemon is (so this container 
