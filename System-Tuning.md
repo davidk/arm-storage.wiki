@@ -27,4 +27,4 @@ Then add `usb-storage.quirks=999A:888B:u,111d:0222:u,0333:a441:u` to `seenv boot
 
 You should end up with something in `/media/boot/boot.ini` that looks like this:
 
-`setenv bootargs "${bootrootfs} ${videoconfig} ${hdmi_phy_control} ${hid_quirks} smsc95xx.macaddr=${macaddr} ${external_watchdog} usb-storage.quirks=999A:888B:u,111d:0222:u,0333:a441:u"`
+    setenv bootargs "${bootrootfs} ${videoconfig} ${hdmi_phy_control} ${hid_quirks} smsc95xx.macaddr=${macaddr} ${external_watchdog} usb-storage.quirks=999A:888B:u,111d:0222:u,0333:a441:u"
