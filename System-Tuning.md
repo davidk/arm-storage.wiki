@@ -17,7 +17,7 @@ Make all /dev/sd stuff spin down through udev (h/t: [Arch Linux Wiki](https://wi
 	Advanced power management level: 127
 	Advanced power management level: 127
 
-### Disk dropouts: USB disk drive quirks, disable UAS
+### [IMPORTANT] Disk dropouts: USB disk drive quirks, disable UAS
 
 UAS can cause instability (disks might disappear under load). An unsightly bandaid is to disable it, at the expense of some performance (the file is located in `/media/boot/boot.ini`): https://wiki.odroid.com/odroid-xu4/os_images/linux/ubuntu_4.14/20171213#known_issues_and_tips
 
