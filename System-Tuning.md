@@ -1,3 +1,5 @@
+This system tuning balances for safety and performance (jumbo frames / disabling UAS). 
+
 ### Speedup: Jumbo frames (for networks which support GigE) -- this works around stock dhcp cfg overriding MTU too:
 
     echo -e '\nauto eth0\niface eth0 inet dhcp\n\tpost-up /sbin/ifconfig eth0 mtu 9000' | sudo tee -a /etc/network/interfaces
