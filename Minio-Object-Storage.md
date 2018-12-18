@@ -1,4 +1,4 @@
-### Minio Object Storage
+### Dockerfile
 
 Minio no longer provides a Dockerfile/pre-built image for armhf architectures. However, we can still build one ourselves.
 
