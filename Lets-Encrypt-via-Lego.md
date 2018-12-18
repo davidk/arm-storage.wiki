@@ -13,7 +13,7 @@ This will automatically provision a Lets Encrypt SSL certificate that can be sha
     -v $HOME/.config/lego:/.lego \
     -e CLOUDFLARE_EMAIL="REPLACE_ME@example.com" \
     -e CLOUDFLARE_API_KEY="REPLACE_ME" \
-    keyglitch/lego-arm \
+    keyglitch/arm-storage:lego \
     --email="REPLACE_ME@example.com" \
     --domains="REPLACE_ME.example.com" \
     --dns="cloudflare" \
@@ -30,7 +30,7 @@ This will automatically provision a Lets Encrypt SSL certificate that can be sha
     -v $HOME/.config/lego:/.lego \
     -e CLOUDFLARE_EMAIL="REPLACE_ME@example.com" \
     -e CLOUDFLARE_API_KEY="REPLACE_ME" \
-    keyglitch/lego-arm \
+    keyglitch/arm-storage:lego \
     --email="REPLACE_ME@example.com" \
     --domains="REPLACE_ME.example.com" \
     --dns="cloudflare" \
