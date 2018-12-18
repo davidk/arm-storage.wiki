@@ -6,7 +6,7 @@ Check out the [Minio armhf Dockerfile](https://raw.githubusercontent.com/davidk/
 
 The one on the Hub is re-built occasionally, at random, and can be pulled by doing:
 
-`docker pull keyglitch/arm-storage:minio-latest`
+`docker pull keyglitch/arm-storage:minio`
 
 # Adding mount points for an external disk
 
