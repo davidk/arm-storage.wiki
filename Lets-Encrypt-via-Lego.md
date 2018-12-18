@@ -1,4 +1,4 @@
-### Lets Encrypt via Lego:
+### Lets Encrypt via Lego and CloudFlare DNS:
 
 This will automatically provision a Lets Encrypt SSL certificate that can be shared across every service through container volume mounts. The current setup assumes a domain name using [CloudFlare](https://cloudflare.com)'s DNS.
 
