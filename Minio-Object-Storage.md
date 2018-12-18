@@ -46,7 +46,7 @@ Running minio:
     -v $HOME/.config/lego/certificates/$HOSTNAME.key:/root/.minio/certs/private.key \
     -v $HOME/.config/lego/certificates/$HOSTNAME.crt:/root/.minio/certs/public.crt \
     --restart unless-stopped \
-    keyglitch/arm-storage:minio-latest server /export
+    keyglitch/arm-storage:minio server /export
 
 Minio will now be accessible on port 443. To login, run `docker logs minio-instance` to grab the necessary credentials. Or run `cat ~/.config/minio/config.json | jq -r '.credential|select(".accessKey|.secretKey")'` (sudo may be needed).
 
