@@ -27,6 +27,14 @@ Running Perkeep:
 
 ### Storing Perkeep's data in Minio
 
+#### Subdomains
+
+Setting up a subdomain that points to minio called `mybucket.your-minio-instance-no-port.example.com` will cause Perkeep to use `mybucket` on Minio instance `your-minio-instance-no-port.example.com` to store blobs.
+
+The `docker run` command stays the same, including the volume mounts (the indexes are built on disk).
+
+#### Perkeep configuration
+
 It's possible to make Perkeep use Minio's storage for blobs, instead of putting Perkeep on a single drive. The configuration looks something like this:
 
 `~/.config/perkeep/server-config.json` (be sure to change `auth`, `baseURL`, `identity`, and `s3` to your own values)
@@ -46,6 +54,8 @@ It's possible to make Perkeep use Minio's storage for blobs, instead of putting 
         }
 
 There doesn't seem to be anything other than [virtual-hosted-style URLs](https://docs.aws.amazon.com/AmazonS3/latest/dev/UsingBucket.html#access-bucket-intro) for access, so Minio will have to be configured appropriately. 
+
+#### Minio configuration
 
 Here's a sample **minio** configuration ([find more information on all the knobs here](https://docs.minio.io/docs/minio-server-configuration-guide.html)):
 
@@ -83,9 +93,3 @@ Put this in `~/.config/minio/config.json` (in this configuration `domain` and `r
 			}
 		}
 	}
-
-#### Subdomains
-
-Setting up a subdomain that points to minio called `mybucket.your-minio-instance-no-port.example.com` will cause Perkeep to use `mybucket` on Minio instance `your-minio-instance-no-port.example.com` to store blobs.
-
-The `docker run` command stays the same, including the volume mounts (the indexes are built on disk).
