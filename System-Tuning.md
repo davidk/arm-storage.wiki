@@ -25,7 +25,7 @@ To easily find the USB VID/PID of your disks, run the following:
 
 `lsusb -tv`
 
-Then add `usb-storage.quirks=999A:888B:u,111d:0222:u,0333:a441:u` to `setenv bootargs`, separating each unique USB VID/PID with a `,` and substituting your own values.
+Then add `usb-storage.quirks=YOUR:OWN:u,VALUES:HERE:u,FROM:LSUSB:u` to `setenv bootargs`, separating each unique USB VID/PID with a `,` and substituting your own values.
 
 You should end up with something in `/media/boot/boot.ini` that looks like this:
 
